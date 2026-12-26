@@ -1,0 +1,19 @@
+{
+  "name": "Sky Whalefall",
+  "id": "com.cellinlab.skywhalefall",
+  "version": "0.2.0",
+  "build": 2,
+  "renderer": "hybrid",
+  "input": {
+    "touch": {
+      "needs": [],
+      "controls": "page"
+    }
+  },
+  "entry": "index.html",
+  "resolution": 1080,
+  "hybrid": {
+    "quality": "medium",
+    "rayScale": 0.5
+  }
+}
